@@ -5,7 +5,7 @@ Duplicate the example.monkey project and change the LinkNode calls that define t
 
 ## API
 
-`LinkNode(fromPage, toPage{, otherPages}{, pageType})`
+`LinkNodes(fromPage, toPage{, otherPages}{, pageType})`
 
 **fromPage** - Int - Primary page/node  
 **toPage** - Int - The page/node the primary page/node goes to. Options used for color coding: -1 = good ending, -2 = blah ending  
