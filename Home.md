@@ -7,10 +7,10 @@ Duplicate the example.monkey project and change the LinkNode calls that define t
 
 `LinkNodes(fromPage, toPage{, otherPages}{, pageType})`
 
-**fromPage** - Int - Primary page/node  
-**toPage** - Int - The page/node the primary page/node goes to. Options used for color coding: -1 = good ending, -2 = blah ending  
-**otherPages** - Int - Optional other pages/nodes (can have up to 6 total pages)  
-**pageType** - String - Current options: "c" = node has combat, "?" = node uses an item to go somewhere unknown  
+**fromPage** - _Int_ - Primary page/node  
+**toPage** - _Int_ - The page/node the primary page/node goes to. Options used for color coding: -1 = good ending, -2 = blah ending  
+**otherPages** - _Int_ - Optional other pages/nodes (can have up to 6 total pages)  
+**pageType** - _String_ - Current options: "c" = node has combat, "?" = node uses an item to go somewhere unknown  
 
 ## Behavior
 
