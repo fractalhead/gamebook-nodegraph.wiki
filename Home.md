@@ -1,16 +1,17 @@
-Welcome to the gamebook-nodegraph wiki!
+# gamebook-nodegraph wiki
 
-Use: duplicate the example.monkey project and change the LinkNode calls that define the book's structure.
+## Use
+duplicate the example.monkey project and change the LinkNode calls that define the book's structure.
 
-API:
+## API
 
-LinkNode(fromPage, toPage{, otherPages}{, pageType})
+`LinkNode(fromPage, toPage{, otherPages}{, pageType})`
 
-fromPage - Int - Primary page/node
-toPage - Int - The page/node the primary page/node goes to. Options used for color coding: -1 = good ending, -2 = blah ending
-otherPages - Int - Optional other pages/nodes (can have up to 6 total pages)
-pageType - String - Current options: "c" = node has combat, "?" = node uses an item to go somewhere unknown
+**fromPage** - Int - Primary page/node
+**toPage** - Int - The page/node the primary page/node goes to. Options used for color coding: -1 = good ending, -2 = blah ending
+**otherPages** - Int - Optional other pages/nodes (can have up to 6 total pages)
+**pageType** - String - Current options: "c" = node has combat, "?" = node uses an item to go somewhere unknown
 
-Behavior:
+## Behavior
 
-- Bad endings should be ignored. By default, if a node has no nodes it continues to, it's considered a bad ending (death) and is colored red.
+Bad endings should be ignored. By default, if a node has no nodes it continues to, it's considered a bad ending (death) and is colored red.
